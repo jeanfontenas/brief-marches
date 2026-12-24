@@ -57,3 +57,4 @@ date,modele,tokens_entree,tokens_cache_lus,tokens_sortie,recherches_web,cout_usd
 2026-12-21,claude-opus-5-5,6,7769,4671,4,0.3630
 2026-12-22,claude-opus-5-5,6,7732,4431,4,0.3510
 2026-12-23,claude-opus-5-5,8,41142,5468,4,0.3855
+2026-12-24,claude-opus-5-5,8,43055,5048,4,0.3698
